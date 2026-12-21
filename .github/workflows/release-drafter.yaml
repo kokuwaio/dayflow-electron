@@ -17,4 +17,4 @@ jobs:
       pull-requests: read
     steps:
       - name: Update release draft
-        uses: release-drafter/release-drafter@v7
+        uses: release-drafter/release-drafter@v8
